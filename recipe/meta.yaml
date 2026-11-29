@@ -1,5 +1,5 @@
 {% set name = "city2graph" %}
-{% set version = "1.1.0" %}
+{% set version = "1.2.0" %}
 {% set python_min = "3.12" %}
 {% set python_max = "3.15" %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/city2graph-{{ version }}.tar.gz
-  sha256: e951e778df3ce5b6dd6b91587bb33d4639ff712786e92df76f0506173d75f993
+  sha256: eecaadd6ab81f53eb42ec873e15bad145f58bbde5e3b534526d4b51f0a3137bc
 
 build:
   noarch: python
