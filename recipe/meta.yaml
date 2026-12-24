@@ -1,5 +1,5 @@
 {% set name = "city2graph" %}
-{% set version = "1.2.0" %}
+{% set version = "1.2.1" %}
 {% set python_min = "3.12" %}
 {% set python_max = "3.15" %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/city2graph-{{ version }}.tar.gz
-  sha256: eecaadd6ab81f53eb42ec873e15bad145f58bbde5e3b534526d4b51f0a3137bc
+  sha256: 1c8fb6c82547e17775e67f81fc108f573ef648b14006721eec088ac066c7afda
 
 build:
   noarch: python
@@ -31,7 +31,7 @@ requirements:
     - libpysal >=4.12.1
     - momepy >=1.0.0
     - numpy >=1.24
-    - overturemaps >=0.18.1
+    - overturemaps >=2.1.2
     - pandas >=2.0
     - pyproj >=3.5
     - rustworkx >=0.17.1
